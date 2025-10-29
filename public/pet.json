@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+    "image": "https://i.ibb.co.com/sdKm5Tm1/gettyimages-1353881348-2048x2048.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+    "image": "https://i.ibb.co.com/JjtjwKyM/gettyimages-1301901134-1024x1024.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Heated Pet Bed Service",
+    "providerName": "WarmTail Care",
+    "providerEmail": "support@warmtail.com",
+    "price": 40,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "Keep your pets warm with our heated bed installation and comfort setup service.",
+    "image": "https://i.ibb.co.com/qYNXJRkR/8197-N6p5-b-L-AC-SX679.jpg",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Nutritional Winter Diet Plan",
+    "providerName": "PetHealth Nutritionists",
+    "providerEmail": "diet@pethealth.com",
+    "price": 20,
+    "rating": 4.6,
+    "slotsAvailable": 6,
+    "description": "Customized winter diet plans to boost immunity and maintain energy in cold weather.",
+    "image": "https://i.ibb.co.com/N6PNsdZr/stock-photo-zaporizhzhia-ukraine-june-a-tabby-cat-sits-next-to-a-package-of-purina-pro-plan-26483512.jpg",
+    "category": "Nutrition"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Fur Conditioning & Anti-Dry Skin Treatment",
+    "providerName": "SnowPaw Spa",
+    "providerEmail": "care@snowpawspa.com",
+    "price": 35,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Moisturizing and fur-softening treatment to prevent dryness during winter.",
+    "image": "https://i.ibb.co.com/0jPRzwZK/71-Dey6-Mxi-L-AC-SL1500.jpg",
+    "category": "Spa & Grooming"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Winter Walking Gear Rental",
+    "providerName": "FrostyPaws Rentals",
+    "providerEmail": "info@frostypaws.com",
+    "price": 15,
+    "rating": 4.5,
+    "slotsAvailable": 8,
+    "description": "Rent insulated leashes, boots, and jackets for safe outdoor walks in winter.",
+    "image": "https://i.ibb.co.com/LDf9Xr1Z/gettyimages-1166296241-1024x1024.jpg",
+    "category": "Accessories"
+  }
+]
